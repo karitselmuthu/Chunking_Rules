@@ -1,4 +1,5 @@
 # 🧩 Chunking Rules
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Chunking_Rules?style=flat-square)](https://github.com/karitselmuthu/Chunking_Rules/languages)
 
 A single-page app to upload a document (or load one from **Amazon S3**), pick one of **ten chunking strategies**, tune **Chunk Size** and **Chunk Overlap** (each strategy ships sensible defaults), and see exactly how the text is split.
 
